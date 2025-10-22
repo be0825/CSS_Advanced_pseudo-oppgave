@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pseudoselectors</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Lær pseudo-elementer</h1>
+    <ul>
+      <li>First child</li>
+      <li></li>
+      <li></li>
+      <li>fourth child skal ekskluderes fra styling</li>
+      <li>last child</li>
+    </ul>
+    <section>
+      <div>
+        <p>
+          La oss lage en fremhevet seksjon med: En dekorativ ::before og ::after
+          som lager en "boks" rundt teksten. Bruk :focus til å gi en
+          spesialeffekt på et tekstfelt når det er i fokus. Bruk :nth-of-type
+          for å style én spesifikk underseksjon./
+        </p>
+      </div>
+      <div id="divNOT">
+        <p>
+          Denne diven skal ekskluderes fra styling på bakgrunnen når det hovres.
+        </p>
+      </div>
+      <div>
+        <p>
+          Lag en fremhevet seksjon med: En dekorativ ::before og ::after som
+          lager en "boks" rundt teksten. Bruk :focus til å gi en spesialeffekt
+          på et tekstfelt når det er i fokus. Bruk :nth-of-type for å style én
+          spesifikk underseksjon.*/
+        </p>
+      </div>
+    </section>
+    <button class="button">Knapp for interaktiv handling</button>
+    <section class="box">
+      <p>Her skal jeg lage boks rundt teksten.</p>
+      <button id="focus"><p>Denne paragrafen skal fokuseres.</p></button>
+      <p>Denn paragrafen skal styles med :nth-of-type</p>
+    </section>
+  </body>
+</html>
